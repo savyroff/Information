@@ -5,18 +5,18 @@ from discord.ext import commands
 
 TOKEN = ""
 
-GUILD_ID = 1458079554278129721  # ID Discord сервера
-CHANNEL_ID = 1458081872851767414  # ID канала #информация
-
+GUILD_ID = 1453830527705550981  # ID Discord сервера
+CHANNEL_ID = 1458082973382475873 # ID канала #информация
+    
 # СТИЛЬ MIRAGE
-MIRAGE_YELLOW = 0xF5C400
+MIRAGE_YELLOW = 0xC0E2f2
 
 # КАРТИНКИ (ЗАМЕНИ НА СВОИ)
-LOGO_URL = "https://tenor.com/view/gato-cora%C3%A7%C3%A3o-felino-forsaken-memes-gif-12413845295037633769"
-BANNER_INFO = "https://example.com/banner_info.png"
-BANNER_SERVERS = "https://example.com/banner_servers.png"
-BANNER_RULES = "https://example.com/banner_rules.png"
-BANNER_SUPPORT = "https://example.com/banner_support.png"
+LOGO_URL = "https://cdn.discordapp.com/attachments/1458089769929277533/1461047542199353537/2_1.png?ex=6973ae0f&is=69725c8f&hm=a962779845b2191b01f5e7da946d72932810e8acfdffbc273797326a7d48708f"
+BANNER_INFO = "https://cdn.discordapp.com/attachments/1458089769929277533/1462412094375723323/photo_2026-01-18_14-35-49.jpg?ex=696e18e5&is=696cc765&hm=672590c85210066c33fee185b9750582eb973a5e52c9de13953b449f3763db34"
+BANNER_SERVERS = "https://cdn.discordapp.com/attachments/1458089769929277533/1462412094375723323/photo_2026-01-18_14-35-49.jpg?ex=696e18e5&is=696cc765&hm=672590c85210066c33fee185b9750582eb973a5e52c9de13953b449f3763db34"
+BANNER_RULES = "https://cdn.discordapp.com/attachments/1458089769929277533/1462412094375723323/photo_2026-01-18_14-35-49.jpg?ex=696e18e5&is=696cc765&hm=672590c85210066c33fee185b9750582eb973a5e52c9de13953b449f3763db34"
+BANNER_SUPPORT = "https://cdn.discordapp.com/attachments/1458089769929277533/1462412094375723323/photo_2026-01-18_14-35-49.jpg?ex=696e18e5&is=696cc765&hm=672590c85210066c33fee185b9750582eb973a5e52c9de13953b449f3763db34"
 
 # ================= BOT =================
 
